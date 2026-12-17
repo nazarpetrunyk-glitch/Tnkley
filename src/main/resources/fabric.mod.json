@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "tinekryl",
+  "version": "${version}",
+  "name": "Тінекрил / Shadowwing",
+  "description": "Оригінальні нічні дракони: яйце над багаттям, ріст, приручення, політ верхи. Елітри вилучені.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ua.tinekryl.TinekrylMod"],
+    "client": ["ua.tinekryl.client.TinekrylClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
